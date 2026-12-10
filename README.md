@@ -2,7 +2,9 @@
 
 I'm a Full Stack Developer working mainly with **MERN, React Native and TypeScript**.
 
-I build web and mobile applications with a focus on **REST APIs, authentication, database-driven systems and performance**.
+I build web and mobile applications with a focus on **REST APIs, authentication, database-driven systems and performance**. Around 3 years of hands-on work so far, currently at **Figment Global Solutions**.
+
+Open to full stack / MERN roles (remote, Delhi NCR, Chandigarh, Mohali).
 
 ## Tech Stack
 
@@ -14,17 +16,31 @@ I build web and mobile applications with a focus on **REST APIs, authentication,
 
 **Languages:** JavaScript, TypeScript, Java, C/C++
 
-**Tools & Deployment:** Git, GitHub, Postman, Vercel, Azure, Netlify
+**DevOps & Tools:** Docker, AWS (EC2, S3), CI/CD, Git, GitHub, Postman, Vercel, Azure, Netlify
 
 ## Professional Experience
 
-**MERN Full Stack Developer — Corazor Technology**
+**Software Developer — Figment Global Solutions** (May 2026 - present)
+
+* Working on production workflows for the Rajasthan Government RITMS platform (client-side engagement).
+* API integrations, transaction validation and live issue analysis during UAT and production.
+* Log analysis, incident troubleshooting, deployment coordination and post go-live support.
+* Containerized services with Docker so UAT and production deployments stay consistent.
+
+**MERN Full Stack Developer — Corazor Technology** (2024 - 2026)
 
 * Developed and maintained production web and mobile applications using React, React Native, Node.js and MongoDB.
-* Built REST APIs with Node.js and Express.js, including authentication and role-based access control.
-* Worked on database indexing and caching to improve API performance.
-* Developed reusable React and React Native components across web and mobile applications.
-* Worked in agile teams with iterative releases and client-driven requirements.
+* Built 2 React Native apps: Spectrable (live on Play Store) and Trulogist (logistics app for customers, transporters and drivers).
+* Built REST APIs with Node.js and Express.js handling 5,000+ requests a day, with JWT auth and role-based access control.
+* Cut API response time by around 35% with database indexing and caching.
+* Built 20+ reusable React and React Native components shared across web and mobile.
+* Worked in agile teams with 2-week sprints and client-driven requirements.
+
+**React.js Developer — Syntorix Technology** (Jan 2024 - May 2024)
+
+* Built reusable Next.js components used across 5 client projects.
+* Added server-side rendering and code splitting, which improved page load by about 40% and reduced bundle size by 20%.
+
 ## Featured Projects
 
 ### [Trrip — AI-Powered Travel Itinerary Generator](https://github.com/Saini-Gaurav/trrip-app)
@@ -64,15 +80,25 @@ A full-stack expense management application with authentication, filtering, pagi
 * Controller → Service → Repository → Model architecture
 * Deployed frontend and backend
 
+### [TaskFlow - Task Management](https://github.com/Saini-Gaurav/task-management)
+
+A task management app with a Next.js frontend and a TypeScript + Express API.
+
+**Tech:** Next.js, TypeScript, Zustand, Tailwind CSS, Node.js, Express, Prisma
+
+* JWT authentication with bcrypt password hashing
+* Prisma for the database layer with migrations and seed data
+* Request validation, Helmet and request logging on the API
+
 ## Currently Learning
 
 * Microservices architecture
 * System design and backend architecture
-* Docker and AWS
+* Going deeper into AWS and Docker
 * Data structures and algorithms
 * LLD and design patterns
 ## Connect
 
-* LinkedIn: [linkedin.com/in/gaurav-saini-117ba922](https://www.linkedin.com/in/gaurav-saini-117ba922/)
+* LinkedIn: [linkedin.com/in/gaurav-saini-117ba9229](https://www.linkedin.com/in/gaurav-saini-117ba9229/)
 * GitHub: [github.com/Saini-Gaurav](https://github.com/Saini-Gaurav)
 
